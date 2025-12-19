@@ -1,0 +1,12 @@
+.btn-ecole{
+    padding: 8px 24px;
+    background-color: rgb(82, 235, 235);
+    border: none;
+    border-radius: 20px;
+}
+.btn-chambre{
+ padding: 8px 24px;
+    background-color: rgb(226, 10, 10);
+    border: none;
+    border-radius: 20px;
+}
